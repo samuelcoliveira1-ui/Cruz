@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>As Três Cruzes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Lora', 'serif'],
+                        'title': ['Cinzel', 'serif'],
+                    },
+                    colors: {
+                        'dark': '#0a0a0a',
+                        'paper': '#e5e5e5',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #d4d4d8;
+        }
+
+        /* Animação suave de entrada */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 1.5s ease-out forwards;
+        }
+
+        .delay-1 { animation-delay: 0.5s; }
+        .delay-2 { animation-delay: 1.5s; }
+        .delay-3 { animation-delay: 2.5s; }
+        .delay-4 { animation-delay: 3s; }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Efeito no placeholder do vídeo */
+        .video-placeholder {
+            background: linear-gradient(145deg, #18181b, #0f0f11);
+            border: 1px solid #27272a;
+            transition: all 0.3s ease;
+        }
+        
+        .video-placeholder:hover {
+            border-color: #52525b;
+            box-shadow: 0 0 30px rgba(255,255,255,0.03);
+        }
+    </style>
+</head>
+<body class="font-serif antialiased selection:bg-zinc-700 selection:text-white min-h-screen flex flex-col items-center justify-center py-16 px-6 sm:px-12 md:py-24">
+
+    <!-- Container Principal do Texto -->
+    <main class="max-w-3xl w-full mx-auto flex flex-col gap-8 leading-relaxed text-lg md:text-xl text-zinc-300">
+        
+        <div class="fade-in">
+            <p class="font-title text-2xl md:text-3xl text-zinc-100 mb-6 text-center tracking-wide">
+                E no fim existiam três cruzes.
+            </p>
+        </div>
+
+        <div class="space-y-6 fade-in delay-1">
+            <p>Mas nenhuma delas havia sido feita para o Filho de Deus.</p>
+            <p>Nunca foram.</p>
+        </div>
+
+        <div class="space-y-6 fade-in delay-2">
+            <p>A primeira pertencia ao pecador — ao homem que caiu, que se afogou na própria miséria e transformou a própria alma em um templo de vaidades, violência e fome. Era a cruz destinada à carne corrupta, ao coração que escolheu rastejar mesmo podendo se erguer.</p>
+
+            <p>A segunda era do próprio pecado — não do ato, mas da essência. Daquilo que sussurra no escuro, que contamina virtudes, que transforma amor em obsessão, justiça em crueldade e fé em fanatismo. A cruz do pecado não era feita de madeira, mas de culpa, desejo e podridão. Era nela que o mal deveria ser pregado, exposto e morto diante dos olhos do mundo.</p>
+
+            <p>E a terceira… a terceira era para o criador do pecado.</p>
+
+            <p>Para aquele que primeiro ensinou a humanidade a odiar, a invejar, a destruir. A entidade que fez da dor um idioma e da corrupção uma herança. A cruz mais antiga, mais pesada e mais cruel jamais construída. Uma cruz feita não para um corpo, mas para uma eternidade de condenação.</p>
+        </div>
+
+        <div class="space-y-6 fade-in delay-3">
+            <p>Essas eram as três cruzes.</p>
+            <p>O destino delas nunca foi a santidade.</p>
+            <p>Nunca foi o puro.</p>
+            <p>Nunca foi o inocente.</p>
+            <p>Mas o mundo é covarde demais para crucificar aquilo que realmente teme.</p>
+        </div>
+
+        <div class="space-y-6 fade-in delay-4">
+            <p>Os homens não tiveram coragem de matar o pecado. Não tiveram força para encarar o criador dele. E tampouco suportaram reconhecer a própria podridão.</p>
+            <p>Então escolheram algo mais fácil.</p>
+            <p class="text-zinc-100 font-medium">Mataram a santidade.</p>
+            <p>Pregaram o inocente na madeira destinada aos monstros, porque a pureza sempre incomodou mais do que a corrupção. O pecado convive com os homens; a santidade os acusa apenas por existir.</p>
+            <p>E assim, diante de um céu silencioso e de uma humanidade ajoelhada na própria cegueira, a única coisa verdadeiramente sem culpa foi erguida numa cruz que jamais lhe pertenceu.</p>
+            <p>Não porque ele merecia morrer.</p>
+            <p class="text-zinc-100 italic">Mas porque o mundo precisava que a luz sangrasse para não enxergar a própria escuridão.</p>
+        </div>
+
+        <!-- DIVISOR -->
+        <div class="w-full flex justify-center py-12 fade-in delay-4">
+            <div class="h-px w-24 bg-zinc-800"></div>
+        </div>
+
+        <section class="w-full fade-in delay-4 pb-16">
+    <video class="w-full aspect-video rounded-xl object-cover shadow-2xl" controls>
+        <source src="cruz.mp4" type="video/mp4">
+        Seu navegador não suporta a tag de vídeo.
+    </video>
+</section>
+                
+    </main>
+
+</body>
+</html>
